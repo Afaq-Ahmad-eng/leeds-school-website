@@ -3,7 +3,6 @@
 Standalone React 18 + Vite site. The Admin IMS is a separate project (`leeds-admin-portal`).
 Mock data only (`src/data/mockData.js`, `src/data/schoolData.js`); nothing is saved after a reload.
 
-
     npm install
     npm run dev      # http://localhost:5175
     npm run build
